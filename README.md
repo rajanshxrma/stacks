@@ -52,6 +52,8 @@ Reproduce with `python3 scripts/eval_stacks.py`.
 - `NLEmbedding`'s semantic discrimination is real but not perfect at fine granularity (see the threshold bug above) -- retrieval leans on generation-time grounding to compensate, which works, but isn't the same as a more powerful (and heavier) embedding model getting the ranking right in the first place.
 - No Spotlight/App Intents integration yet -- the original idea for this project mentioned surfacing results through Spotlight's entity schemas; that's Swift/App Intents territory this repo hasn't taken on, in keeping with the rest of this on-device stack staying pure Python (see [private-agent](https://github.com/rajanshxrma/private-agent)'s own precedent).
 
+If you found this useful, consider starring the repo. It helps other people find it.
+
 ## License
 
 MIT
